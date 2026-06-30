@@ -36,3 +36,4 @@ mini-ai-workspace-starter/
       sample-request.md
       sample-context.md
 ```
+- https://note.com/tasty_dunlin998/n/n203d282c60ad
